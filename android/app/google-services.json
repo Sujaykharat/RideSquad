@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "623340141660",
+    "firebase_url": "https://ridesqaud-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ridesqaud",
+    "storage_bucket": "ridesqaud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623340141660:android:abfc085c99b7300d343a99",
+        "android_client_info": {
+          "package_name": "com.sujay.ridesquad.ridesquad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "623340141660-97437ns7d4o2v3slcv8cvrnc3cv2005s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sujay.ridesquad.ridesquad",
+            "certificate_hash": "99c48047831e41100ce7ad0ace61a7f92bebc6b8"
+          }
+        },
+        {
+          "client_id": "623340141660-4pliqnhb2rj1nmpouduv8act2tgcfdfn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA1rgnpTQa9t75cjiM8i21B7oq1kvU67A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "623340141660-4pliqnhb2rj1nmpouduv8act2tgcfdfn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "623340141660-8m6qm7patb05hhvq5b3mqt2e9c9mcuc3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sujay.ridesquad.ridesquad"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
